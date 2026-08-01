@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aisle Group 採用サイト｜美と空間を、共に創る仲間へ</title>
+<meta name="description" content="株式会社アイル（アイルグループ）の採用サイト。美容（unica / Aisle）と造園・エクステリア（大山造園）。美容師・ネイリスト・アイリスト・庭師・エクステリアデザイナー・事務・アルバイトを募集中。">
+<meta property="og:title" content="Aisle Group 採用サイト｜美と空間を、共に創る仲間へ">
+<meta property="og:description" content="美容と、緑あふれる空間づくり。真面目にコツコツ働ける仲間を、年齢を問わず募集しています。">
+<meta property="og:type" content="website">
+<style>
+  :root {
+    --green-dark: #1a4731;
+    --green-mid: #2d6a4f;
+    --green-light: #52b788;
+    --green-pale: #d8f3dc;
+    --gold: #b5830a;
+    --gold-light: #d9a520;
+    --gold-pale: #fef9ec;
+    --rose: #c05a6e;
+    --rose-pale: #fbeef1;
+    --gray-900: #111827;
+    --gray-700: #374151;
+    --gray-500: #6b7280;
+    --gray-300: #d1d5db;
+    --gray-100: #f3f4f6;
+    --white: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Hiragino Sans', 'Hiragino Kaku Gothic Pro', 'Yu Gothic', 'Meiryo', sans-serif;
+    background: #f8f9fa; color: var(--gray-900);
+    font-size: 16px; line-height: 1.8; -webkit-font-smoothing: antialiased;
+  }
+  img { max-width: 100%; display: block; }
+  a { color: inherit; }
+
+  /* ===== NAV ===== */
+  nav {
+    position: sticky; top: 0; z-index: 200;
+    background: rgba(255,255,255,0.96); backdrop-filter: blur(8px);
+    border-bottom: 3px solid var(--green-dark);
+    padding: 0 20px; display: flex; align-items: center;
+    height: 60px; box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+  }
+  .nav-logo { font-size: 17px; font-weight: 900; color: var(--green-dark); letter-spacing: 2px; margin-right: auto; }
+  .nav-logo span { color: var(--gold); }
+  .nav-links { display: flex; gap: 4px; }
+  .nav-links a {
+    padding: 8px 14px; font-size: 13px; font-weight: 700; color: var(--gray-500);
+    text-decoration: none; border-radius: 8px; transition: all .2s; white-space: nowrap;
+  }
+  .nav-links a:hover { color: var(--green-dark); background: var(--green-pale); }
+  .nav-cta {
+    background: var(--green-dark) !important; color: #fff !important;
+  }
+  .nav-cta:hover { background: var(--green-mid) !important; }
+  @media (max-width: 720px){ .nav-links a:not(.nav-cta){ display:none; } }
+
+  /* ===== HERO ===== */
+  .hero {
+    background: linear-gradient(135deg, var(--green-dark) 0%, var(--green-mid) 55%, #40916c 100%);
+    color: #fff; padding: 80px 24px 72px; position: relative; overflow: hidden; text-align: center;
+  }
+  .hero::before, .hero::after {
+    content:''; position:absolute; border-radius:50%; background: rgba(255,255,255,0.05);
+  }
+  .hero::before { width:360px; height:360px; right:-100px; top:-120px; }
+  .hero::after { width:220px; height:220px; left:-80px; bottom:-100px; }
+  .hero-inner { position: relative; max-width: 820px; margin: 0 auto; }
+  .hero-eyebrow { font-size: 13px; letter-spacing: 6px; font-weight: 700; color: var(--green-light); margin-bottom: 18px; }
+  .hero h1 { font-size: clamp(28px, 5vw, 52px); font-weight: 900; line-height: 1.3; letter-spacing: -0.5px; margin-bottom: 20px; }
+  .hero h1 .accent { color: var(--gold-light); }
+  .hero p { font-size: clamp(15px,2.2vw,18px); color: rgba(255,255,255,0.85); max-width: 620px; margin: 0 auto 32px; }
+  .hero-worlds { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; margin-bottom: 36px; }
+  .world-chip {
+    background: rgba(255,255,255,0.12); border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 40px; padding: 10px 22px; font-size: 15px; font-weight: 700;
+  }
+  .btn {
+    display: inline-block; padding: 15px 36px; border-radius: 40px; font-weight: 800;
+    font-size: 16px; text-decoration: none; transition: transform .15s, box-shadow .2s; cursor: pointer; border: none;
+  }
+  .btn-gold { background: linear-gradient(135deg,var(--gold-light),var(--gold)); color: #fff; box-shadow: 0 6px 20px rgba(181,131,10,0.4); }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(181,131,10,0.5); }
+  .btn-outline { background: transparent; color: #fff; border: 2px solid rgba(255,255,255,0.6); margin-left: 12px; }
+  .btn-outline:hover { background: rgba(255,255,255,0.12); }
+
+  /* ===== SECTION ===== */
+  section { max-width: 1000px; margin: 0 auto; padding: 72px 24px; }
+  .sec-eyebrow { font-size: 12px; letter-spacing: 4px; font-weight: 800; color: var(--green-mid); text-align: center; margin-bottom: 10px; }
+  .sec-title { font-size: clamp(24px,3.6vw,36px); font-weight: 900; color: var(--green-dark); text-align: center; letter-spacing: -0.5px; margin-bottom: 14px; }
+  .sec-lead { text-align: center; color: var(--gray-700); max-width: 640px; margin: 0 auto 44px; }
+
+  /* ===== VALUES ===== */
+  .values { display: grid; grid-template-columns: repeat(auto-fit,minmax(220px,1fr)); gap: 20px; }
+  .value-card {
+    background: #fff; border-radius: 16px; padding: 30px 26px; border: 1px solid var(--gray-300);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05); text-align: center;
+  }
+  .value-card .icon { font-size: 40px; margin-bottom: 14px; }
+  .value-card h3 { font-size: 18px; font-weight: 900; color: var(--green-dark); margin-bottom: 10px; }
+  .value-card p { font-size: 14px; color: var(--gray-700); }
+
+  /* ===== BRANDS ===== */
+  .brands { display: grid; grid-template-columns: repeat(auto-fit,minmax(260px,1fr)); gap: 24px; }
+  .brand-card {
+    border-radius: 18px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+    background: #fff; display: flex; flex-direction: column;
+  }
+  .brand-head { padding: 28px 26px; color: #fff; }
+  .brand-head.beauty { background: linear-gradient(135deg,#8a3a4c,var(--rose)); }
+  .brand-head.nail   { background: linear-gradient(135deg,#b06a8a,#d98cb0); }
+  .brand-head.garden { background: linear-gradient(135deg,var(--green-dark),var(--green-light)); }
+  .brand-head .brand-cat { font-size: 12px; letter-spacing: 3px; opacity: .9; font-weight: 700; }
+  .brand-head .brand-name { font-size: 26px; font-weight: 900; letter-spacing: 1px; margin-top: 4px; }
+  .brand-body { padding: 24px 26px; flex: 1; }
+  .brand-body p { font-size: 14px; color: var(--gray-700); margin-bottom: 16px; }
+  .brand-jobs { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .brand-jobs li { background: var(--gray-100); border-radius: 20px; padding: 6px 14px; font-size: 13px; font-weight: 700; color: var(--gray-700); }
+
+  /* ===== JOBS TABLE ===== */
+  .jobs-wrap { overflow-x: auto; border-radius: 16px; box-shadow: 0 2px 12px rgba(0,0,0,0.06); }
+  table { width: 100%; border-collapse: collapse; background: #fff; min-width: 640px; }
+  th, td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--gray-300); font-size: 14px; }
+  th { background: var(--green-dark); color: #fff; font-weight: 800; font-size: 13px; letter-spacing: 1px; }
+  tr:last-child td { border-bottom: none; }
+  td .jobname { font-weight: 800; color: var(--green-dark); }
+  .tag { display: inline-block; background: var(--green-pale); color: var(--green-dark); border-radius: 6px; padding: 3px 10px; font-size: 12px; font-weight: 700; }
+  .tag.arbeit { background: var(--gold-pale); color: var(--gold); }
+
+  /* ===== SNS ===== */
+  .sns-section { background: var(--green-dark); color: #fff; }
+  .sns-section .sec-eyebrow { color: var(--green-light); }
+  .sns-section .sec-title, .sns-section .sec-lead { color: #fff; }
+  .sns-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 18px; max-width: 900px; margin: 0 auto; }
+  .sns-card {
+    display: flex; align-items: center; gap: 14px; background: rgba(255,255,255,0.08);
+    border: 1px solid rgba(255,255,255,0.15); border-radius: 14px; padding: 20px 22px;
+    text-decoration: none; color: #fff; transition: transform .15s, background .2s;
+  }
+  .sns-card:hover { transform: translateY(-3px); background: rgba(255,255,255,0.14); }
+  .sns-icon { width: 46px; height: 46px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+  .sns-icon.ig { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); }
+  .sns-icon.line { background: #06c755; }
+  .sns-icon.tiktok { background: #010101; border: 1px solid rgba(255,255,255,0.3); }
+  .sns-icon.web { background: var(--gold); }
+  .sns-card .sns-label { font-size: 15px; font-weight: 800; }
+  .sns-card .sns-sub { font-size: 12px; color: rgba(255,255,255,0.7); }
+
+  /* ===== CTA / APPLY ===== */
+  .apply { background: linear-gradient(135deg,var(--gold-pale),#fff); text-align: center; }
+  .apply .box {
+    background: #fff; border: 1px solid var(--gray-300); border-radius: 20px;
+    padding: 48px 32px; max-width: 620px; margin: 0 auto; box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+  }
+  .apply h2 { font-size: 28px; font-weight: 900; color: var(--green-dark); margin-bottom: 14px; }
+  .apply p { color: var(--gray-700); margin-bottom: 28px; }
+  .apply .btn-gold { font-size: 18px; }
+  .apply .note { font-size: 13px; color: var(--gray-500); margin-top: 20px; }
+
+  /* ===== FOOTER ===== */
+  footer { background: var(--gray-900); color: rgba(255,255,255,0.7); text-align: center; padding: 40px 24px; font-size: 13px; }
+  footer .fname { color: #fff; font-weight: 900; font-size: 16px; letter-spacing: 1px; margin-bottom: 8px; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">AISLE <span>GROUP</span></div>
+  <div class="nav-links">
+    <a href="#values">私たちの想い</a>
+    <a href="#brands">事業・ブランド</a>
+    <a href="#jobs">募集職種</a>
+    <a href="#sns">SNS</a>
+    <a href="#apply" class="nav-cta">応募する</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">AISLE GROUP RECRUITING</div>
+    <h1>美と<span class="accent">空間</span>を、<br>共に創る仲間へ。</h1>
+    <p>髪も、指先も、まなざしも。そして、緑あふれる庭も、暮らしを彩る外構も。<br>アイルグループは「美しさ」と「心地よい空間」を、まっすぐに届けています。</p>
+    <div class="hero-worlds">
+      <div class="world-chip">💇‍♀️💅👁️ 美容・サロン</div>
+      <div class="world-chip">🌳🏡 造園・エクステリア</div>
+    </div>
+    <div>
+      <a href="#apply" class="btn btn-gold">応募・お問い合わせ</a>
+      <a href="#jobs" class="btn btn-outline">募集職種を見る</a>
+    </div>
+  </div>
+</header>
+
+<!-- VALUES -->
+<section id="values">
+  <div class="sec-eyebrow">OUR VALUE</div>
+  <h2 class="sec-title">大切にしているのは、"コツコツ"の力。</h2>
+  <p class="sec-lead">特別な才能よりも、毎日まじめに積み重ねられること。私たちはそんな人と、長く一緒に成長していきたいと考えています。</p>
+  <div class="values">
+    <div class="value-card">
+      <div class="icon">🌱</div>
+      <h3>コツコツ真面目に</h3>
+      <p>休まず、地道に。日々の積み重ねを何より大切にする方を歓迎します。</p>
+    </div>
+    <div class="value-card">
+      <div class="icon">🎂</div>
+      <h3>年齢は問いません</h3>
+      <p>やる気があれば世代は関係なし。幅広い年代の仲間が活躍しています。</p>
+    </div>
+    <div class="value-card">
+      <div class="icon">🤝</div>
+      <h3>仲間として</h3>
+      <p>「従業員」ではなく「仲間集め」。グループ全体で人を大切にします。</p>
+    </div>
+    <div class="value-card">
+      <div class="icon">🌟</div>
+      <h3>成長できる環境</h3>
+      <p>美容も造園も、手に職がつく仕事。未経験からのスタートも応援します。</p>
+    </div>
+  </div>
+</section>
+
+<!-- BRANDS -->
+<section id="brands">
+  <div class="sec-eyebrow">OUR BRANDS</div>
+  <h2 class="sec-title">2つの世界、3つのブランド</h2>
+  <p class="sec-lead">美容の感性と、空間づくりの技術。異なる強みを持つブランドが、ひとつのグループとして人の暮らしを豊かにします。</p>
+  <div class="brands">
+    <div class="brand-card">
+      <div class="brand-head beauty">
+        <div class="brand-cat">HAIR & BEAUTY</div>
+        <div class="brand-name">Aisle</div>
+      </div>
+      <div class="brand-body">
+        <p>髪・肌・まなざしまで。トータルで「なりたい自分」を叶える美容サロン。</p>
+        <ul class="brand-jobs">
+          <li>✂️ 美容師</li><li>👁️ アイリスト</li><li>👩‍💼 事務・フロント</li>
+        </ul>
+      </div>
+    </div>
+    <div class="brand-card">
+      <div class="brand-head nail">
+        <div class="brand-cat">NAIL SALON</div>
+        <div class="brand-name">unica</div>
+      </div>
+      <div class="brand-body">
+        <p>指先から自信を。一人ひとりに寄り添うネイル＆ビューティ。</p>
+        <ul class="brand-jobs">
+          <li>💅 ネイリスト</li><li>👁️ アイリスト</li><li>👩‍💼 受付・事務</li>
+        </ul>
+      </div>
+    </div>
+    <div class="brand-card">
+      <div class="brand-head garden">
+        <div class="brand-cat">GARDEN & EXTERIOR</div>
+        <div class="brand-name">大山造園</div>
+      </div>
+      <div class="brand-body">
+        <p>庭も、外構も。緑と設計で暮らしの風景をデザインする造園・エクステリア。</p>
+        <ul class="brand-jobs">
+          <li>🌿 庭師</li><li>📐 エクステリアデザイナー</li><li>🚧 施工スタッフ</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOBS -->
+<section id="jobs">
+  <div class="sec-eyebrow">RECRUITMENT</div>
+  <h2 class="sec-title">募集職種一覧</h2>
+  <p class="sec-lead">正社員・アルバイト・パート、いずれも全職種で募集中です。まずはお気軽にお問い合わせください。</p>
+  <div class="jobs-wrap">
+    <table>
+      <thead>
+        <tr><th>職種</th><th>部門</th><th>雇用形態</th><th>歓迎する年齢の目安</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><span class="jobname">美容師</span></td><td>美容・サロン（Aisle）</td><td><span class="tag">正社員</span> <span class="tag arbeit">ｱﾙﾊﾞｲﾄ</span></td><td>〜60歳</td></tr>
+        <tr><td><span class="jobname">ネイリスト</span></td><td>美容・サロン（unica）</td><td><span class="tag">正社員</span> <span class="tag arbeit">ｱﾙﾊﾞｲﾄ</span></td><td>〜60歳</td></tr>
+        <tr><td><span class="jobname">アイリスト</span></td><td>美容・サロン</td><td><span class="tag">正社員</span> <span class="tag arbeit">ｱﾙﾊﾞｲﾄ</span></td><td>〜60歳</td></tr>
+        <tr><td><span class="jobname">事務・フロント</span></td><td>美容・サロン</td><td><span class="tag">正社員</span> <span class="tag arbeit">ﾊﾟｰﾄ</span></td><td>〜60歳</td></tr>
+        <tr><td><span class="jobname">庭師</span></td><td>造園（大山造園）</td><td><span class="tag">正社員</span> <span class="tag arbeit">ｱﾙﾊﾞｲﾄ</span></td><td>60歳以上も歓迎</td></tr>
+        <tr><td><span class="jobname">エクステリアデザイナー</span></td><td>エクステリア</td><td><span class="tag">正社員</span></td><td>60歳以上も歓迎</td></tr>
+        <tr><td><span class="jobname">施工スタッフ</span></td><td>造園・エクステリア</td><td><span class="tag">正社員</span> <span class="tag arbeit">ｱﾙﾊﾞｲﾄ</span></td><td>60歳以上も歓迎</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p style="text-align:center;font-size:13px;color:var(--gray-500);margin-top:16px;">※年齢はあくまで目安です。エクステリア・造園部門は経験を重視し、60歳以上の方も活躍しています。</p>
+</section>
+
+<!-- SNS -->
+<section id="sns" class="sns-section" style="max-width:none;">
+  <div style="max-width:1000px;margin:0 auto;">
+    <div class="sec-eyebrow">FOLLOW US</div>
+    <h2 class="sec-title">アイルグループを、もっと身近に。</h2>
+    <p class="sec-lead">日々の仕事の様子・スタッフの声・お客様の声を発信中。気になったブランドをフォローしてください。</p>
+    <div class="sns-grid">
+      <a class="sns-card" href="#" data-sns="instagram">
+        <div class="sns-icon ig">📷</div>
+        <div><div class="sns-label">Instagram</div><div class="sns-sub">@aisle_group（設定してください）</div></div>
+      </a>
+      <a class="sns-card" href="#" data-sns="line">
+        <div class="sns-icon line">💬</div>
+        <div><div class="sns-label">公式LINE</div><div class="sns-sub">友だち追加で相談OK</div></div>
+      </a>
+      <a class="sns-card" href="#" data-sns="tiktok">
+        <div class="sns-icon tiktok">🎵</div>
+        <div><div class="sns-label">TikTok</div><div class="sns-sub">お仕事の裏側を発信</div></div>
+      </a>
+      <a class="sns-card" href="#apply" data-sns="web">
+        <div class="sns-icon web">🏠</div>
+        <div><div class="sns-label">採用サイト</div><div class="sns-sub">このページがハブです</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- APPLY -->
+<section id="apply" class="apply" style="max-width:none;">
+  <div class="box">
+    <h2>いっしょに働きませんか？</h2>
+    <p>「話を聞いてみたい」だけでも大歓迎です。<br>下のボタンからLINEまたはお問い合わせフォームでご連絡ください。</p>
+    <a href="#" class="btn btn-gold" data-sns="line">📱 公式LINEで応募・相談する</a>
+    <p class="note">LINE / Instagram DM / お電話 いずれでも受け付けています。<br>担当より順次ご連絡いたします。</p>
+  </div>
+</section>
+
+<footer>
+  <div class="fname">株式会社アイル（AISLE GROUP）</div>
+  <div>美容（Aisle / unica）・造園・エクステリア（大山造園）</div>
+  <div style="margin-top:12px;opacity:.6;">&copy; AISLE GROUP. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
